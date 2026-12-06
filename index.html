@@ -39,7 +39,7 @@
 <header class="lnav">
   <div class="lnav-in">
     <a class="brand" href="index.html"><img src="icon.svg" alt="">Zonecast</a>
-    <nav class="links scroll"><a href="#story">Why</a><a href="#snap">Snap</a><a href="#share">Share</a><a href="#features">Features</a><a href="#film">Film</a><a href="support.html">Support</a></nav>
+    <nav class="links scroll"><a href="#privacy">Privacy</a><a href="#story">Why</a><a href="#snap">Snap</a><a href="#share">Share</a><a href="#features">Features</a><a href="#film">Film</a><a href="support.html">Support</a></nav>
     <a class="btn small" href="https://apps.microsoft.com/detail/9MTLJZ63NM8K">Get</a>
   </div>
 </header>
@@ -57,7 +57,7 @@
 <section class="hero c">
   <div class="narrow">
     <h1 class="hl">Big ideas. Big screen. <span class="grad">Big problem solved.</span></h1>
-    <p class="lede">Zonecast splits your monitor into zones and snaps every window into place. In a call, it shares just one zone, so people see a page they can read.</p>
+    <p class="lede">Zonecast turns your monitor into zones so you can snap every window into place. On a call, it shares one of the zones, so you can drag windows in and out of it without sharing your whole screen.</p>
     <div class="ctas">
       <a class="btn big" href="https://apps.microsoft.com/detail/9MTLJZ63NM8K">Get it from the Microsoft Store</a>
       <a class="more" href="#film">Watch the film ›</a>
@@ -68,6 +68,32 @@
     <div class="stand"></div><div class="base"></div>
     <p class="fine">Windows 10 (2004) and Windows 11 · Arm and x64 · Mac version in testing · Sample content shown</p>
   </div>
+</section>
+
+<style>
+.priv{background:#fff;color:#1d1d1f}
+.priv .shield{width:64px;height:64px;margin:0 auto 18px;display:block}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,40px);max-width:1180px;margin:clamp(40px,5vw,60px) auto 0;text-align:left}
+.pgrid div{border-top:1px solid #d2d2d7;padding-top:18px}
+.pgrid b{display:block;font-size:21px;letter-spacing:-.015em;margin-bottom:6px}
+.pgrid p{color:#424245;font-size:16px}
+.priv .more{display:inline-block;margin-top:36px;color:#0a66c2}
+.priv .lede{color:#424245}
+@media(max-width:900px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="priv pad c" id="privacy">
+  <svg class="shield" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#3b82f6"/></linearGradient></defs><path d="M32 4 L54 12 V30 C54 45 44 55 32 60 C20 55 10 45 10 30 V12 Z" fill="url(#sg)"/><path d="M22 32 l7 7 l13 -15" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <h2 class="h2">Your screen. Your business.</h2>
+  <p class="lede">Zonecast works entirely on your PC. Nothing you do with it is sent anywhere, to us or anyone else.</p>
+  <div class="pgrid">
+    <div><b>Nothing leaves your device.</b><p>Zonecast makes no network connections at all. No servers, no cloud, no phoning home.</p></div>
+    <div><b>No account. No sign-in.</b><p>Install it and go. There's nothing to register and no personal details to hand over.</p></div>
+    <div><b>No analytics. No ads.</b><p>No tracking and no usage data, ever. Your settings stay in a file on your PC.</p></div>
+    <div><b>Shared zones stay in memory.</b><p>Share Zone copies the zone into a window in memory only. Zonecast never saves or sends it; only the call app you choose shares it.</p></div>
+  </div>
+  <a class="more" href="privacy.html">Read the privacy policy ›</a>
 </section>
 
 <style>
@@ -200,9 +226,9 @@
       <div class="art big grad">0 <span style="font-size:.4em;letter-spacing:0">admin prompts</span></div>
     </article>
     <article class="tile t-g">
-      <h3>Private by design.</h3>
-      <p>No account, no analytics, no ads. Zonecast makes no network connections. Settings live in a file on your PC.</p>
-      <div class="art big grad">0 <span style="font-size:.4em;letter-spacing:0">network connections</span></div>
+      <h3>Native on Arm and x64.</h3>
+      <p>Built for both kinds of Windows PC, including Snapdragon laptops. No emulation, no lag.</p>
+      <div class="art big grad">2 <span style="font-size:.4em;letter-spacing:0">native builds</span></div>
     </article>
   </div>
 </section>
