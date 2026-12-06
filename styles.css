@@ -59,3 +59,16 @@ details>div{margin-top:10px}
 .foot a{color:var(--mute)}
 .foot a:hover{color:var(--ink)}
 .foot .c{margin-right:auto}
+
+/* Apple-style local nav: sticky, translucent, blurred */
+.lnav{position:sticky;top:0;z-index:50;background:rgba(10,14,26,.72);-webkit-backdrop-filter:saturate(180%) blur(20px);backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(255,255,255,.08)}
+.lnav-in{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:18px;padding:0 max(5vw,16px);height:56px}
+.lnav .brand{font-size:20px;margin-right:auto}
+.lnav .brand img{width:28px;height:28px}
+.lnav .links{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none}
+.lnav .links::-webkit-scrollbar{display:none}
+.lnav .links a{color:#c7cbd4;text-decoration:none;font-size:14px;white-space:nowrap}
+.lnav .links a:hover,.lnav .links a[aria-current]{color:#fff}
+.btn.small{min-height:30px;padding:0 16px;border-radius:999px;font-size:14px}
+@media(max-width:640px){.lnav .links{display:none}}
+.lt kbd{background:#fff;border-color:#d2d2d7;color:#1d1d1f}
