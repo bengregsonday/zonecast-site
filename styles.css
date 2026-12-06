@@ -1,0 +1,61 @@
+/* VOICE   product site: calm, exact, confident
+   IDEA    the page behaves like an ultrawide monitor: zones, bezels, one lit centre pane
+   PICTURE a 21:9 screen split 25/50/25, the centre zone shared into a call tile beside a "whole screen" strip
+   COLOUR  deep navy ground (from the icon), white ink, teal-to-blue accent for the shared zone, call-red for the share border
+   TYPE    system UI faces (Segoe UI Variable / SF Pro): no third-party font requests
+   LAYOUT  title band across the top, the screen full width beneath, then bands of features, shortcuts, privacy, get it */
+:root{color-scheme:dark;--bg:#0e1526;--bg2:#141d33;--panel:#1a2540;--ink:#eef2f8;--mute:#a9b4c8;--line:rgba(255,255,255,.12);--teal:#5eead4;--blue:#3b82f6;--red:#ef4444;--accent:linear-gradient(135deg,#5eead4,#3b82f6)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI Variable Text","Segoe UI",-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:var(--teal)}
+a:hover{color:#99f6e4}
+a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:3px;border-radius:6px}
+img{max-width:100%}
+h1,h2,h3{font-family:"Segoe UI Variable Display","Segoe UI",-apple-system,"SF Pro Display",system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;text-wrap:balance;margin:0}
+h1{font-size:clamp(36px,5.2vw,58px);font-weight:700}
+h2{font-size:clamp(28px,3.4vw,40px);font-weight:700}
+h3{font-size:19px;font-weight:600;letter-spacing:-.01em}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--bg2);border-block:1px solid var(--line)}
+code,kbd{font:15px/1.4 "Cascadia Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+kbd{display:inline-block;padding:2px 8px;border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;background:var(--panel);white-space:nowrap}
+code{overflow-wrap:anywhere}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Navigation */
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:12px 28px;padding:18px max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:-.01em;margin-right:auto}
+.brand img{width:36px;height:36px}
+.nav a.link{color:var(--mute);text-decoration:none;font-size:16px}
+.nav a.link:hover,.nav a.link[aria-current]{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:12px;background:var(--accent);color:#06121f;font-weight:700;text-decoration:none;font-size:16px;white-space:nowrap}
+.btn:hover{color:#06121f;filter:brightness(1.08)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.btn.ghost:hover{color:var(--ink);background:var(--panel)}
+
+/* Text pages (privacy, support) */
+.doc{max-width:760px;margin:0 auto}
+.doc h1{margin-bottom:12px}
+.doc .lead{font-size:20px;color:var(--ink);margin:20px 0 8px}
+.doc h2{font-size:26px;margin:44px 0 12px}
+.doc p,.doc li{color:#d5dcea}
+.doc p+p{margin-top:12px}
+.doc ul{padding-left:22px;margin:12px 0}
+.doc li+li{margin-top:6px}
+.meta{color:var(--mute);font-size:15px}
+details{border-top:1px solid var(--line);padding:16px 0}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--teal);font-weight:400;font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details>div{margin-top:10px}
+
+/* Footer */
+.foot{padding:36px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:15px}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+.foot a{color:var(--mute)}
+.foot a:hover{color:var(--ink)}
+.foot .c{margin-right:auto}
