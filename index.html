@@ -62,7 +62,7 @@
   <div class="wrap">
     <div class="top">
       <div>
-        <h1>Zones for your wide screen. Share one, not all of it.</h1>
+        <h1>Big ideas. Big screen. Big problem solved.</h1>
       </div>
       <div>
         <p class="sub">Zonecast splits a monitor into zones and snaps windows into them. In a call, it shares a single zone, so people see a readable page instead of a thin strip of your whole ultrawide.</p>
@@ -75,6 +75,23 @@
     </div>
     <div class="monitor"><div class="view full" id="main"></div><span class="label">Illustration with sample content</span></div>
     <div class="stand"></div><div class="base"></div>
+  </div>
+</section>
+
+<style>
+.snap{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);align-items:center}
+.snap p{color:#cfd7e6;margin-top:16px}
+.snap video{width:100%;height:auto;border-radius:14px;border:1px solid var(--line);display:block;background:#0b1222}
+@media(max-width:820px){.snap{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<section class="band" id="snap">
+  <div class="wrap snap">
+    <div>
+      <h2>Hold Shift, drag, drop</h2>
+      <p>Hold Shift while you drag a window and the zones appear. The one under the pointer lights up. Let go and the window fills it exactly.</p>
+    </div>
+    <video src="snap.mp4" autoplay muted loop playsinline aria-label="A window dragged with Shift held snaps into the centre zone"></video>
   </div>
 </section>
 
