@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Window zones on Mac: a FancyZones alternative for macOS | Zonecast</title>
+<meta name="description" content="FancyZones only runs on Windows. How to get custom window zones on a Mac, snap windows by dragging or with shortcuts, and share one zone in calls.">
+<link rel="canonical" href="https://zonecast.au/guides/window-zones-mac.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Zonecast">
+<meta property="og:title" content="Window zones on Mac: FancyZones-style snapping for macOS">
+<meta property="og:description" content="FancyZones only runs on Windows. How to get custom window zones on a Mac, snap windows by dragging or with shortcuts, and share one zone in calls.">
+<meta property="og:url" content="https://zonecast.au/guides/window-zones-mac.html">
+<meta property="og:image" content="https://zonecast.au/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="icon" href="../icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../styles.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Window zones on Mac: FancyZones-style snapping for macOS",
+   "description": "FancyZones only runs on Windows. How to get custom window zones on a Mac, snap windows by dragging or with shortcuts, and share one zone in calls.",
+   "url": "https://zonecast.au/guides/window-zones-mac.html",
+   "datePublished": "2026-12-07",
+   "dateModified": "2026-12-07",
+   "inLanguage": "en-AU",
+   "author": {
+    "@type": "Person",
+    "name": "Ben Gregson-Day"
+   },
+   "image": "https://zonecast.au/og-image.png",
+   "publisher": {
+    "@type": "Organization",
+    "name": "Zonecast",
+    "logo": {
+     "@type": "ImageObject",
+     "url": "https://zonecast.au/apple-touch-icon.png"
+    }
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Zonecast",
+     "item": "https://zonecast.au/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Guides",
+     "item": "https://zonecast.au/guides/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Window zones on Mac",
+     "item": "https://zonecast.au/guides/window-zones-mac.html"
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+.doc table{width:100%;border-collapse:collapse;margin:16px 0;font-size:16px}
+.doc th,.doc td{text-align:left;padding:10px 12px;border-bottom:1px solid rgba(255,255,255,.12);color:#d5dcea;vertical-align:top}
+.doc th{color:#fff}
+.doc ol{padding-left:22px;margin:12px 0}
+.doc ol li+li{margin-top:6px}
+.doc h3{font-size:20px;margin:28px 0 8px;color:#fff}
+.doc .crumbs{font-size:14px;color:#86868b;margin-bottom:18px}
+.doc .crumbs a{color:#86868b}
+.doc .cta{margin-top:36px;padding:24px;border:1px solid rgba(255,255,255,.12);border-radius:18px}
+</style>
+</head>
+<body>
+<header class="lnav">
+  <div class="lnav-in">
+    <a class="brand" href="../index.html"><img src="../icon.svg" alt="">Zonecast</a>
+    <nav class="links scroll"><a href="../index.html#features">Features</a><a href="../index.html#faq">FAQ</a><a href="./" >Guides</a><a href="../support.html">Support</a></nav>
+    <a class="btn small" href="../index.html#get">Get</a>
+  </div>
+</header>
+
+<main class="band">
+  <article class="doc">
+    <p class="crumbs"><a href="../index.html">Zonecast</a> › <a href="./">Guides</a> › Window zones on Mac</p>
+    <h1>Window zones on Mac: FancyZones-style snapping for macOS</h1>
+    <p class="meta">Updated 7 December 2026</p>
+    <p class="lead">FancyZones, the zone layout tool in Microsoft PowerToys, only runs on Windows. On a Mac, Zonecast gives you the same idea: draw your own zones on each monitor, then snap windows into them by holding Shift while you drag, or with a shortcut.</p>
+
+    <h2>What macOS already does</h2>
+    <p>Recent versions of macOS can tile windows. Drag a window to the edge or corner of the screen and it fills half or a quarter of the display. That suits a laptop screen. On an ultrawide, halves are often too wide to be useful, and you can't define your own layouts, such as a wide centre zone with narrow columns either side.</p>
+
+    <h2>Why custom zones suit wide monitors</h2>
+    <p>A common ultrawide layout is 25 / 50 / 25: mail or chat on the left, your main work in the centre, notes or a call on the right. The centre zone is close to 16:9, which makes it the right shape to share in a video call.</p>
+
+    <h2>Set up zones on your Mac with Zonecast</h2>
+    <ol>
+      <li><a href="../downloads/Zonecast.dmg">Download Zonecast</a>, open it and drag it into Applications. It runs on macOS 13 or later, on Apple silicon and Intel Macs.</li>
+      <li>Open Zonecast. It lives in the menu bar. Grant Accessibility permission when asked, so it can move windows.</li>
+      <li>Open Settings, then Layouts. Ultrawides start at 25 / 50 / 25. Pick a template, or edit the zones: drag to move, pull a corner to resize, split, add or delete.</li>
+      <li>On the Displays tab, choose a layout for each monitor. Each display keeps its own.</li>
+    </ol>
+
+    <h2>Snap windows into zones</h2>
+    <ul>
+      <li><b>Drag:</b> hold Shift and drag a window by its title bar. The zones appear. Let go over a zone and the window fills it. Let go on the line between two zones to span both. You can change Shift to Control, Option or Command in Settings.</li>
+      <li><b>Keyboard:</b> <kbd>⌃⌥1</kbd> to <kbd>⌃⌥9</kbd> moves the active window to a zone. <kbd>⌃⌥↩</kbd> fills the display.</li>
+      <li><b>App rules:</b> tell Zonecast where each app belongs, for example Mail in zone 1 and Teams in zone 3. New windows open there, and <kbd>⌃⌥0</kbd> puts everything back after a meeting.</li>
+    </ul>
+
+    <h2>Share one zone in a call</h2>
+    <p>Press <kbd>⌃⌥⇧</kbd> and a zone number to mirror that zone into a window called Zonecast Share, then share that window in Teams, Zoom or Google Meet. People see one readable, 16:9-shaped area instead of your whole ultrawide. macOS asks for Screen Recording permission the first time. <a href="share-part-of-ultrawide-screen.html">More on sharing part of an ultrawide screen</a>.</p>
+
+    <h2>Other Mac window managers</h2>
+    <p>Rectangle (free and open source) and Magnet (paid) snap windows to preset positions such as halves, thirds and corners, mostly by keyboard. They're good choices if presets are all you need. Zonecast is for when you want your own zone layout per monitor, drag-to-snap, app rules, and the ability to share a zone in calls.</p>
+
+    <div class="cta">
+      <h2 style="margin-top:0">Try Zonecast for Mac</h2>
+      <p>Free for 7 days, then a one-time payment of A$14.95 (US$9.99). One licence covers up to three Macs. No subscription.</p>
+      <p><a class="btn" href="../downloads/Zonecast.dmg">Download for Mac</a></p>
+    </div>
+  </article>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span class="c">© 2026 Ben Gregson-Day</span>
+    <a href="./">Guides</a>
+    <a href="../support.html">Support</a>
+    <a href="../privacy.html">Privacy</a>
+  </div>
+</footer>
+</body>
+</html>

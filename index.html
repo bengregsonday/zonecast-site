@@ -3,8 +3,130 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zonecast</title>
-<meta name="description" content="Zonecast splits a wide monitor into zones, snaps windows into them, and shares just one zone in Teams, Zoom or Meet.">
+<title>Zonecast: window zones and ultrawide screen sharing, Mac and Windows</title>
+<meta name="description" content="Split an ultrawide monitor into zones, snap windows into them, and share just one zone in Teams, Zoom or Google Meet, so people can read it. For Mac and Windows.">
+<link rel="canonical" href="https://zonecast.au/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zonecast">
+<meta property="og:title" content="Zonecast: share one zone of your ultrawide, not the whole thing">
+<meta property="og:description" content="Window zones and readable screen sharing for wide monitors in Teams, Zoom and Google Meet. Mac and Windows.">
+<meta property="og:url" content="https://zonecast.au/">
+<meta property="og:image" content="https://zonecast.au/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Zonecast on an ultrawide monitor, with one zone shared in a video call">
+<meta property="og:locale" content="en_AU">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Zonecast",
+   "url": "https://zonecast.au/",
+   "image": "https://zonecast.au/og-image.png",
+   "description": "Window manager and zone screen sharing for ultrawide and large monitors. Split each monitor into zones, snap windows into them, and share just one zone in Microsoft Teams, Zoom or Google Meet.",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "macOS 13 or later, Windows 10, Windows 11",
+   "downloadUrl": "https://zonecast.au/downloads/Zonecast.dmg",
+   "softwareVersion": "0.6.0",
+   "author": {
+    "@type": "Person",
+    "name": "Ben Gregson-Day"
+   },
+   "offers": [
+    {
+     "@type": "Offer",
+     "name": "Zonecast for Mac licence",
+     "price": "14.95",
+     "priceCurrency": "AUD",
+     "url": "https://buy.polar.sh/polar_cl_WZaATOqPaaFwZWRGrQ0mwFgmjhaMvi2JvHJGh3tkUpA",
+     "availability": "https://schema.org/InStock"
+    }
+   ],
+   "sameAs": [
+    "https://apps.microsoft.com/detail/9MTLJZ63NM8K"
+   ]
+  },
+  {
+   "@type": "WebSite",
+   "name": "Zonecast",
+   "url": "https://zonecast.au/",
+   "inLanguage": "en-AU"
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Why does my ultrawide screen look tiny when I share it in Teams, Zoom or Google Meet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Call apps fit a shared screen into a roughly 16:9 area on the viewer's screen. A 21:9 or 32:9 monitor is much wider than that, so the whole picture is shrunk to fit the width and shown as a short strip with black bars above and below. Text becomes hard to read. Sharing a 16:9-shaped part of the screen fills the viewer's tile instead."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I share only part of my screen in Microsoft Teams?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Teams is built around sharing a whole screen or a single window. Zonecast bridges the gap: press Ctrl+Alt+Shift and a zone number (Control+Option+Shift on Mac) and Zonecast mirrors that zone of your screen into a window called Zonecast Share. In Teams, share that window. Anything you drag into the zone during the call appears for everyone."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I share part of my screen in Google Meet?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Google Meet lets you present a tab, a window or your entire screen. To show only part of a wide monitor, start sharing a zone in Zonecast, then choose A window in Meet and pick Zonecast Share."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Doesn't Zoom already let you share a portion of the screen?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Zoom has Share Screen, Advanced, Portion of Screen, which shares a frame you position by hand. Zonecast works the same way in every call app, starts with one shortcut, and shares the same zones you snap your windows into, so the shared area always lines up with your layout."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is there a FancyZones-style window manager for Mac?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. FancyZones is part of Microsoft PowerToys, which runs only on Windows. Zonecast gives macOS custom zones, such as 25 / 50 / 25 on an ultrawide: hold Shift while dragging a window to snap it into a zone, or use Control+Option+1 to 9. Recent versions of macOS can tile windows into halves and quarters, but not into your own zone layouts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What does Zonecast cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "On Mac, try everything free for 7 days, then buy a licence for A$14.95 (US$9.99). It's a one-time payment, with no subscription, and the licence works on up to three Macs. The Windows version is available from the Microsoft Store."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does Zonecast send my screen or data anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Zonecast never sends your screen, windows or zones anywhere. The shared zone is copied into a window in memory, and only the call app you choose shares it. On Mac, the only network requests are the licence check and a daily check for updates."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which computers does Zonecast run on?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Mac: macOS 13 or later on Apple silicon and Intel Macs. Windows: Windows 10 (version 2004) or Windows 11, on both x64 and Arm PCs. On Windows it installs without admin rights. On Mac it needs Accessibility permission to move windows and Screen Recording permission to share a zone."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -39,7 +161,7 @@
 <header class="lnav">
   <div class="lnav-in">
     <a class="brand" href="index.html"><img src="icon.svg" alt="">Zonecast</a>
-    <nav class="links scroll"><a href="#privacy">Privacy</a><a href="#story">Why</a><a href="#snap">Snap</a><a href="#share">Share</a><a href="#features">Features</a><a href="#film">Film</a><a href="support.html">Support</a></nav>
+    <nav class="links scroll"><a href="#privacy">Privacy</a><a href="#story">Why</a><a href="#snap">Snap</a><a href="#share">Share</a><a href="#features">Features</a><a href="#film">Film</a><a href="#faq">FAQ</a><a href="guides/">Guides</a><a href="support.html">Support</a></nav>
     <a class="btn small" href="#get">Get</a>
   </div>
 </header>
@@ -51,11 +173,13 @@
 .monitor video{display:block;width:100%;aspect-ratio:21/9;border-radius:6px;background:#0c1427}
 .stand{width:22%;height:clamp(14px,2.4vw,36px);margin:0 auto;background:linear-gradient(#c9d2e3,#8793ab);clip-path:polygon(18% 0,82% 0,100% 100%,0 100%);opacity:.85}
 .base{width:34%;height:clamp(6px,.8vw,10px);margin:0 auto;border-radius:99px;background:linear-gradient(#c9d2e3,#8793ab);opacity:.85}
+.eyebrow{color:#5eead4;font-size:clamp(14px,1.4vw,17px);font-weight:600;letter-spacing:.01em;margin-bottom:18px;text-wrap:balance}
 .hero .fine{color:#86868b;font-size:14px;text-align:center;padding:22px 0 clamp(48px,7vw,90px)}
 </style>
 
 <section class="hero c">
   <div class="narrow">
+    <p class="eyebrow">Window zones and screen sharing for ultrawide monitors · Mac and Windows</p>
     <h1 class="hl">Big ideas. Big screen. <span class="grad">Big problem solved.</span></h1>
     <p class="lede">Zonecast turns your monitor into zones so you can snap every window into place. On a call, it shares one of the zones, so you can drag windows in and out of it without sharing your whole screen.</p>
     <div class="ctas">
@@ -109,7 +233,7 @@
   <h2 class="h2">Big screen? Big sharing problem...</h2>
   <div class="copy">
     <p>I love my ultra-wide monitor; it's seriously cool. Just one BIG problem. When I share my screen during Teams, Zoom or Meet calls, people see a tiny band with the content I want to share somewhere within it. The workaround is to share the window instead of the screen; cue awkward switching of windows when I need to show something different. So, instead of selling my ultra-wide monitor, I decided to build Zonecast.</p>
-    <p>Press <kbd>Ctrl+Alt+Shift+2</kbd> and Zonecast mirrors zone 2 into a window called Zonecast Share. Pick that window in Teams, Zoom or Meet. A red border on your screen marks exactly what is shared. Drag a different app or window into the zone mid-call and everyone on the call can see it.</p>
+    <p>Press <kbd>Ctrl+Alt+Shift+2</kbd> (<kbd>⌃⌥⇧2</kbd> on Mac) and Zonecast mirrors zone 2 into a window called Zonecast Share. Pick that window in Teams, Zoom or Meet. A red border on your screen marks exactly what is shared. Drag a different app or window into the zone mid-call and everyone on the call can see it.</p>
   </div>
 </section>
 
@@ -126,7 +250,7 @@
   <h2 class="h2">Everything where you want it. <span class="grad">In a snap.</span></h2>
   <p class="lede">Shift happens. Hold it while you drag and your zones light up. Let go and the window fills the zone, edge to edge.</p>
   <div class="steps">
-    <div class="step"><b>Hold Shift.</b><p>Start dragging any window by its title bar. Prefer Ctrl, Alt or the Windows key? Swap it in Settings.</p></div>
+    <div class="step"><b>Hold Shift.</b><p>Start dragging any window by its title bar. Prefer another key, such as Ctrl, Option or the Windows key? Swap it in Settings.</p></div>
     <div class="step"><b>Pick a zone.</b><p>The zone under the pointer turns blue. Hover the line between two zones to span both.</p></div>
     <div class="step"><b>Let go.</b><p>The window snaps in. Drop at the top edge instead and it fills the whole display.</p></div>
   </div>
@@ -208,7 +332,7 @@
     </article>
     <article class="tile t-c">
       <h3>Tidy up in one keystroke.</h3>
-      <p>After a meeting or a dock, <kbd>Ctrl+Alt+0</kbd> puts every ruled app back.</p>
+      <p>After a meeting or a dock, <kbd>Ctrl+Alt+0</kbd> (<kbd>⌃⌥0</kbd> on Mac) puts every ruled app back.</p>
       <div class="art big grad" style="font-size:clamp(40px,4.4vw,56px)">Ctrl+Alt+0</div>
     </article>
     <article class="tile t-d">
@@ -218,18 +342,18 @@
     </article>
     <article class="tile t-e">
       <h3>Live, not a snapshot.</h3>
-      <p>The shared zone updates about 20 times a second, so video and scrolling come through.</p>
-      <div class="art big grad">20<span style="font-size:.4em;letter-spacing:0"> fps</span></div>
+      <p>The shared zone updates 20 to 30 times a second, so video and scrolling come through.</p>
+      <div class="art big grad">30<span style="font-size:.4em;letter-spacing:0"> fps</span></div>
     </article>
     <article class="tile t-f">
       <h3>No admin rights. No strings.</h3>
-      <p>Installs for your account only, so it works on most managed PCs. Your organisation's policies still apply.</p>
+      <p>On Windows it installs for your account only, so it works on most managed PCs. Your organisation's policies still apply.</p>
       <div class="art big grad">0 <span style="font-size:.4em;letter-spacing:0">admin prompts</span></div>
     </article>
     <article class="tile t-g">
-      <h3>Native on Arm and x64.</h3>
-      <p>Built for both kinds of Windows PC, including Snapdragon laptops. No emulation, no lag.</p>
-      <div class="art big grad">2 <span style="font-size:.4em;letter-spacing:0">native builds</span></div>
+      <h3>Native on Mac and Windows.</h3>
+      <p>Built for Apple silicon and Intel Macs, and for x64 and Arm PCs, including Snapdragon laptops. No emulation, no lag.</p>
+      <div class="art big grad">4 <span style="font-size:.4em;letter-spacing:0">native builds</span></div>
     </article>
   </div>
 </section>
@@ -254,7 +378,7 @@
 
 <section class="lt pad c" id="shortcuts">
   <h2 class="h2">Take the shortcut.</h2>
-  <p class="lede">Move, fill, arrange and share without reaching for the mouse. If another app already owns a shortcut, the tray menu tells you.</p>
+  <p class="lede">Move, fill, arrange and share without reaching for the mouse. On Mac, Ctrl is Control (⌃) and Alt is Option (⌥). If another app already owns a shortcut, Zonecast's menu tells you.</p>
   <div class="kb">
     <div><span>Move the active window to zone 1 to 9</span><kbd>Ctrl+Alt+1–9</kbd></div>
     <div><span>Fill the display</span><kbd>Ctrl+Alt+Enter</kbd></div>
@@ -266,13 +390,40 @@
 </section>
 
 <style>
+.faq .list{max-width:860px;margin:clamp(36px,5vw,56px) auto 0;text-align:left}
+.faq details{border-top:1px solid #d2d2d7;padding:18px 0}
+.faq details:last-child{border-bottom:1px solid #d2d2d7}
+.faq summary{cursor:pointer;font-size:clamp(18px,1.8vw,21px);font-weight:600;color:#1d1d1f;letter-spacing:-.01em;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:#0a66c2;font-weight:400}
+.faq details[open] summary::after{content:"–"}
+.faq .lede .more{font-size:inherit}
+.faq details p{margin-top:10px;font-size:17px;line-height:1.55}
+</style>
+
+<section class="lt pad faq c" id="faq">
+  <h2 class="h2">Questions, answered.</h2>
+  <p class="lede">More detail in the guides: <a class="more" href="guides/share-part-of-ultrawide-screen.html">sharing part of an ultrawide screen</a> and <a class="more" href="guides/window-zones-mac.html">window zones on Mac</a>.</p>
+  <div class="list">
+    <details><summary>Why does my ultrawide screen look tiny when I share it in Teams, Zoom or Google Meet?</summary><p>Call apps fit a shared screen into a roughly 16:9 area on the viewer's screen. A 21:9 or 32:9 monitor is much wider than that, so the whole picture is shrunk to fit the width and shown as a short strip with black bars above and below. Text becomes hard to read. Sharing a 16:9-shaped part of the screen fills the viewer's tile instead.</p></details>
+    <details><summary>How do I share only part of my screen in Microsoft Teams?</summary><p>Teams is built around sharing a whole screen or a single window. Zonecast bridges the gap: press Ctrl+Alt+Shift and a zone number (Control+Option+Shift on Mac) and Zonecast mirrors that zone of your screen into a window called Zonecast Share. In Teams, share that window. Anything you drag into the zone during the call appears for everyone.</p></details>
+    <details><summary>Can I share part of my screen in Google Meet?</summary><p>Google Meet lets you present a tab, a window or your entire screen. To show only part of a wide monitor, start sharing a zone in Zonecast, then choose A window in Meet and pick Zonecast Share.</p></details>
+    <details><summary>Doesn't Zoom already let you share a portion of the screen?</summary><p>Yes. Zoom has Share Screen, Advanced, Portion of Screen, which shares a frame you position by hand. Zonecast works the same way in every call app, starts with one shortcut, and shares the same zones you snap your windows into, so the shared area always lines up with your layout.</p></details>
+    <details><summary>Is there a FancyZones-style window manager for Mac?</summary><p>Yes. FancyZones is part of Microsoft PowerToys, which runs only on Windows. Zonecast gives macOS custom zones, such as 25 / 50 / 25 on an ultrawide: hold Shift while dragging a window to snap it into a zone, or use Control+Option+1 to 9. Recent versions of macOS can tile windows into halves and quarters, but not into your own zone layouts.</p></details>
+    <details><summary>What does Zonecast cost?</summary><p>On Mac, try everything free for 7 days, then buy a licence for A$14.95 (US$9.99). It's a one-time payment, with no subscription, and the licence works on up to three Macs. The Windows version is available from the Microsoft Store.</p></details>
+    <details><summary>Does Zonecast send my screen or data anywhere?</summary><p>No. Zonecast never sends your screen, windows or zones anywhere. The shared zone is copied into a window in memory, and only the call app you choose shares it. On Mac, the only network requests are the licence check and a daily check for updates.</p></details>
+    <details><summary>Which computers does Zonecast run on?</summary><p>Mac: macOS 13 or later on Apple silicon and Intel Macs. Windows: Windows 10 (version 2004) or Windows 11, on both x64 and Arm PCs. On Windows it installs without admin rights. On Mac it needs Accessibility permission to move windows and Screen Recording permission to share a zone.</p></details>
+  </div>
+</section>
+
+<style>
 .close{background:radial-gradient(80% 90% at 50% 100%,#1c2a4d 0,#0b1020 60%,#000 100%)}
 .close img{width:clamp(96px,12vw,150px);height:auto;margin-bottom:24px}
 .close .fine{color:#86868b;font-size:14px;margin-top:22px}
 </style>
 
 <section class="close pad c" id="get">
-  <img src="icon.svg" alt="Zonecast icon">
+  <img src="icon.svg" alt="Zonecast app icon" width="150" height="150" loading="lazy">
   <h2 class="hl">Get in the zone.</h2>
   <p class="lede">Try Zonecast free for 7 days, then it&rsquo;s a one-time payment. No subscriptions, no fuss.</p>
   <div class="ctas">
@@ -286,6 +437,7 @@
 <footer class="foot">
   <div class="wrap">
     <span class="c">© 2026 Ben Gregson-Day</span>
+    <a href="guides/">Guides</a>
     <a href="support.html">Support</a>
     <a href="privacy.html">Privacy</a>
   </div>

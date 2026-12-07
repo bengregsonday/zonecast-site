@@ -1,0 +1,17 @@
+# Zonecast
+
+> Zonecast is a window manager and zone screen-sharing app for ultrawide and large monitors, for Mac and Windows. It splits each monitor into custom zones, snaps windows into them, and shares just one zone in Microsoft Teams, Zoom or Google Meet so people on the call can read it.
+
+- Problem it solves: sharing an ultrawide (21:9 or 32:9) screen in a video call shows a small, letterboxed strip. Zonecast mirrors one zone into a window called "Zonecast Share", which you share as a window in any call app. You can drag different apps into the zone mid-call.
+- Window zones: custom layouts per monitor (for example 25 / 50 / 25), snap by holding Shift while dragging or with Ctrl+Alt+1–9 (Control+Option on Mac), per-app rules. A FancyZones-style tool that also runs on macOS.
+- Platforms: macOS 13 or later (Apple silicon and Intel); Windows 10 (2004) and Windows 11 (x64 and Arm), installs without admin rights on Windows.
+- Price (Mac): 7-day free trial, then a one-time A$14.95 (US$9.99) licence for up to three Macs. No subscription. Windows: Microsoft Store.
+- Privacy: no account, no analytics; never sends screen or window content anywhere. Mac makes a licence check and a daily update check.
+
+## Pages
+
+- [Home](https://zonecast.au/): features, comparison and FAQ
+- [How to share part of an ultrawide screen in Teams, Zoom and Google Meet](https://zonecast.au/guides/share-part-of-ultrawide-screen.html)
+- [Window zones on Mac: FancyZones-style snapping for macOS](https://zonecast.au/guides/window-zones-mac.html)
+- [Support](https://zonecast.au/support.html)
+- [Privacy policy](https://zonecast.au/privacy.html)
