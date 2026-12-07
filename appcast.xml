@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Zonecast</title>
+        <item>
+            <title>0.6.0</title>
+            <pubDate>Mon, 07 Dec 2026 13:26:07 +0800</pubDate>
+            <link>https://bengregsonday.github.io/zonecast-site/</link>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[## Zonecast 0.6.0
+
+- Zonecast now updates itself. You'll be told when a new version is ready, and can install it with one click.
+- Choose automatic updates in Settings → General → Updates.
+- The free trial is 7 days.
+]]></description>
+            <enclosure url="https://bengregsonday.github.io/zonecast-site/updates/Zonecast-0.6.0.dmg" length="2394531" type="application/octet-stream" sparkle:edSignature="FoUTxXjo4mkrLZY9ZGrDEF7IM0vgWAoNwEUWZzSYP7rQTwBRcMcgTJYyKC2+7NGEAkEs4CkPCxQPEwTuhqotBA=="/>
+        </item>
+    </channel>
+</rss>
