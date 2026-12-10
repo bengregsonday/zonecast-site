@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zonecast support: Mac and Windows help</title>
-<meta name="description" content="Help with Zonecast on Mac and Windows: installing, snapping windows into zones, app rules, sharing a zone in Teams, Zoom or Meet, licences and updates.">
+<meta name="description" content="Help with Zonecast on Mac and Windows: installing, snapping windows into zones, app rules, desk setups on Windows, sharing a zone in Teams, Zoom or Meet, licences and updates.">
 <link rel="canonical" href="https://zonecast.au/support.html">
 <meta property="og:image" content="https://zonecast.au/og-image.png">
 <link rel="icon" href="favicon.png" type="image/png">
@@ -40,16 +40,30 @@
       <div><p>The same as Windows, with Control (⌃) for Ctrl and Option (⌥) for Alt: ⌃⌥1 to ⌃⌥9 moves the active window to a zone, ⌃⌥↩ fills the display, ⌃⌥0 arranges apps that have rules, ⌃⌥⇧1 to ⌃⌥⇧9 shares a zone, and ⌃⌥⇧0 stops sharing. To snap by dragging, hold Shift while you drag a window by its title bar.</p></div>
     </details>
     <details>
-      <summary>How do the free trial and licence work?</summary>
-      <div><p>Everything works free for 7 days from first launch. After that, buy a licence for A$14.95 (US$9.99), a one-time payment with no subscription. Your key is under Access purchase in the receipt email from Polar, our payment provider. Paste it in Settings, Licence and click Activate. One licence covers up to three Macs. To move it, choose Deactivate This Mac on the old one, or remove that Mac in the <a href="https://polar.sh/bgd/portal">customer portal</a>.</p></div>
-    </details>
-    <details>
       <summary>How do updates work on a Mac?</summary>
       <div><p>Zonecast checks for updates about once a day and asks before installing. You can check now from the menu with Check for Updates…, and turn on automatic installs in Settings, General, Updates.</p></div>
     </details>
     <details>
       <summary>How do I uninstall Zonecast from a Mac?</summary>
       <div><p>Quit Zonecast from its menu, then drag Zonecast from Applications to the Bin. To remove your settings too, delete the folder ~/Library/Application Support/Zonecast. Your licence entries are in Keychain Access under "Zonecast licence". Deactivate the Mac first if you want to use the licence elsewhere.</p></div>
+    </details>
+
+    <h2>Free trial and licence</h2>
+    <details open>
+      <summary>How do the free trial and licence work?</summary>
+      <div><p>Everything works free for 7 days from first launch, on Mac and Windows. After that, buy a licence for A$14.95 (US$9.99), a one-time payment with no subscription. When the trial ends, snapping, shortcuts, app rules, desk setups and Share Zone pause until you enter a key. Your settings are kept.</p></div>
+    </details>
+    <details>
+      <summary>Where do I enter my licence key?</summary>
+      <div><p>Your key is under Access purchase in the receipt email from Polar, our payment provider. On a Mac, open Settings, Licence, paste the key and click Activate. On Windows, right-click the Zonecast icon at the right of the taskbar, choose Enter Licence Key…, paste the key and click Activate.</p></div>
+    </details>
+    <details>
+      <summary>Can I use one licence on my Mac and my PC?</summary>
+      <div><p>Yes. One licence works on Macs and PCs, up to three computers in total. To move it, choose Deactivate This Mac or Deactivate This PC on the old computer, or remove it in the <a href="https://polar.sh/bgd/portal">customer portal</a>.</p></div>
+    </details>
+    <details>
+      <summary>Zonecast for Windows used to be free. What changed?</summary>
+      <div><p>From version 0.3.0, Zonecast for Windows works the same way as the Mac version: a free download from the Microsoft Store, a 7-day trial, then a one-time licence. If you already use it, your 7-day trial starts when you first open the new version.</p></div>
     </details>
 
     <h2>Windows: getting started</h2>
@@ -68,6 +82,24 @@
     <details>
       <summary>Will Zonecast start when I sign in?</summary>
       <div><p>Yes, if you turn on "Start Zonecast when you sign in to Windows" in Settings, General. Windows may also list it in Settings, Apps, Startup, where it can be switched off.</p></div>
+    </details>
+
+    <h2>Windows: desk setups</h2>
+    <details open>
+      <summary>How do I save a desk setup?</summary>
+      <div><p>Plug in at your desk. Arrange the displays in Windows Settings, Display: extend, drag them into order, and choose the main display. Then open Zonecast Settings, Desks and click Save Current Arrangement. Next time you plug in at a matching desk, Zonecast sets the displays up the same way.</p></div>
+    </details>
+    <details>
+      <summary>What counts as a matching desk?</summary>
+      <div><p>Each setup has a Use at choice: only these exact monitors, monitors of the same models, or any desk with the same number of monitors. Each setup can apply automatically or ask first.</p></div>
+    </details>
+    <details>
+      <summary>My two identical monitors are the wrong way round</summary>
+      <div><p>Save a desk setup with both monitors first. Then press Ctrl+Alt+Shift+S, or choose Desk Setup, Swap Monitor Order from the tray menu. Zonecast swaps the order and remembers it for those monitors. Desk Setup, Undo Desk Setup puts back the previous arrangement.</p></div>
+    </details>
+    <details>
+      <summary>Is there a Mac version of desk setups?</summary>
+      <div><p>Not yet. Desk setups are only in Zonecast for Windows for now.</p></div>
     </details>
 
     <h2>Sharing a zone in a call</h2>
@@ -107,7 +139,7 @@
     <h2>Windows: uninstalling</h2>
     <details>
       <summary>How do I remove Zonecast completely?</summary>
-      <div><p>Quit it from the tray menu, then uninstall it from Settings, Apps, Installed apps. Windows removes the Store version's settings with it. Nothing else is left behind.</p></div>
+      <div><p>If you've bought a licence and want to use it on another computer, choose Deactivate This PC in the Licence window first. Then quit Zonecast from the tray menu and uninstall it from Settings, Apps, Installed apps. Windows removes the Store version's settings with it. Your licence and trial date stay in Windows Credential Manager, under Zonecast/licence, so a reinstall picks them up. To remove those too, open Credential Manager, Windows Credentials, and remove the entries that start with Zonecast/licence.</p></div>
     </details>
       <h2>Acknowledgements</h2>
     <p>Zonecast for Mac uses <a href="https://sparkle-project.org">Sparkle</a> for updates, under the MIT licence. Copyright © 2006–2013 Andy Matuschak and the Sparkle Project contributors. The full licence is included in the app at Zonecast.app/Contents/Resources/Acknowledgements.txt.</p>

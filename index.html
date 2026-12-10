@@ -30,7 +30,7 @@
    "applicationCategory": "UtilitiesApplication",
    "operatingSystem": "macOS 13 or later, Windows 10, Windows 11",
    "downloadUrl": "https://zonecast.au/downloads/Zonecast.dmg",
-   "softwareVersion": "0.6.0",
+   "softwareVersion": "0.6.1",
    "author": {
     "@type": "Person",
     "name": "Ben Gregson-Day"
@@ -38,7 +38,7 @@
    "offers": [
     {
      "@type": "Offer",
-     "name": "Zonecast for Mac licence",
+     "name": "Zonecast licence for Mac and Windows",
      "price": "14.95",
      "priceCurrency": "AUD",
      "url": "https://buy.polar.sh/polar_cl_WZaATOqPaaFwZWRGrQ0mwFgmjhaMvi2JvHJGh3tkUpA",
@@ -100,10 +100,18 @@
     },
     {
      "@type": "Question",
+     "name": "What are desk setups?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Desk setups are new in Zonecast for Windows. Arrange your displays once, then save it. Zonecast sets them up the same way whenever you plug in at a matching desk: extend or duplicate, the order of the monitors, the main display and where the laptop screen sits. Identical monitors in the wrong order? Ctrl+Alt+Shift+S swaps them, and Undo Desk Setup puts back the previous arrangement. Desk setups aren't in the Mac version yet."
+     }
+    },
+    {
+     "@type": "Question",
      "name": "What does Zonecast cost?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "On Mac, try everything free for 7 days, then buy a licence for A$14.95 (US$9.99). It's a one-time payment, with no subscription, and the licence works on up to three Macs. The Windows version is available from the Microsoft Store."
+      "text": "Try everything free for 7 days, on Mac or Windows. Then buy a licence for A$14.95 (US$9.99). It's a one-time payment, with no subscription. One licence works on your Macs and PCs, up to three computers in total. On Windows, Zonecast is a free download from the Microsoft Store and you buy the licence in the app."
      }
     },
     {
@@ -111,7 +119,7 @@
      "name": "Does Zonecast send my screen or data anywhere?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No. Zonecast never sends your screen, windows or zones anywhere. The shared zone is copied into a window in memory, and only the call app you choose shares it. On Mac, the only network requests are the licence check and a daily check for updates."
+      "text": "No. Zonecast never sends your screen, windows or zones anywhere. The shared zone is copied into a window in memory, and only the call app you choose shares it. The only network request is the licence check, plus a daily check for updates on Mac. On Windows, the Microsoft Store handles updates."
      }
     },
     {
@@ -161,7 +169,7 @@
 <header class="lnav">
   <div class="lnav-in">
     <a class="brand" href="index.html"><img src="icon.svg" alt="">Zonecast</a>
-    <nav class="links scroll"><a href="#privacy">Privacy</a><a href="#story">Why</a><a href="#snap">Snap</a><a href="#share">Share</a><a href="#features">Features</a><a href="#film">Film</a><a href="#faq">FAQ</a><a href="guides/">Guides</a><a href="support.html">Support</a></nav>
+    <nav class="links scroll"><a href="#privacy">Privacy</a><a href="#story">Why</a><a href="#snap">Snap</a><a href="#share">Share</a><a href="#features">Features</a><a href="#desks">Desks</a><a href="#film">Film</a><a href="#faq">FAQ</a><a href="guides/">Guides</a><a href="support.html">Support</a></nav>
     <a class="btn small" href="#get">Get</a>
   </div>
 </header>
@@ -213,7 +221,7 @@
   <h2 class="h2">Your screen. Your business.</h2>
   <p class="lede">Zonecast works entirely on your computer. Nothing you do with it is sent anywhere, to us or anyone else.</p>
   <div class="pgrid">
-    <div><b>Your windows never leave your device.</b><p>Zonecast never sends your screen, windows or zones anywhere. On Mac, Zonecast only checks your licence and looks for updates. Your screen and windows are never sent anywhere.</p></div>
+    <div><b>Your windows never leave your device.</b><p>Zonecast never sends your screen, windows or zones anywhere. All it sends is a licence check, and on Mac, a check for updates.</p></div>
     <div><b>No account. No sign-in.</b><p>Install it and go. There's nothing to register and no personal details to hand over.</p></div>
     <div><b>No analytics. No ads.</b><p>No tracking and no usage data, ever. Your settings stay in a file on your computer.</p></div>
     <div><b>Shared zones stay in memory.</b><p>Share Zone copies the zone into a window in memory only. Zonecast never saves or sends it; only the call app you choose shares it.</p></div>
@@ -359,6 +367,38 @@
 </section>
 
 <style>
+.desksec{background:radial-gradient(90% 80% at 50% 100%,#1c2a4d 0,#0b1020 55%,#000 100%)}
+.desksec .h2{max-width:12em;margin:0 auto}
+.desksec .eyebrow{color:#5eead4;font-size:clamp(14px,1.4vw,17px);font-weight:600;margin-bottom:18px}
+.deskart{display:flex;align-items:flex-end;justify-content:center;gap:clamp(10px,2vw,22px);max-width:900px;margin:clamp(44px,6vw,72px) auto 0}
+.deskart .mon{flex:3;display:flex;flex-direction:column;align-items:center}
+.deskart .scr{width:100%;aspect-ratio:16/9;border-radius:clamp(8px,1vw,14px);background:linear-gradient(135deg,#5eead4,#3b82f6);display:flex;align-items:center;justify-content:center;font-size:clamp(28px,5vw,64px);font-weight:700;color:#fff;letter-spacing:-.03em;box-shadow:0 30px 60px -30px rgba(59,130,246,.6)}
+.deskart .stem{width:18%;height:clamp(10px,1.6vw,22px);background:linear-gradient(#c9d2e3,#8793ab);opacity:.8}
+.deskart .ft{width:38%;height:clamp(4px,.6vw,8px);border-radius:99px;background:linear-gradient(#c9d2e3,#8793ab);opacity:.8}
+.deskart .lap{flex:1.6;display:flex;flex-direction:column;align-items:center}
+.deskart .lap .scr{background:#1b2440;box-shadow:none;font-size:clamp(16px,2.4vw,30px);color:#a1a1a6}
+.deskart .lap .base{width:116%;height:clamp(5px,.7vw,9px);border-radius:0 0 8px 8px;background:linear-gradient(#c9d2e3,#8793ab);opacity:.8}
+.deskart .swap{align-self:center;color:#5eead4;font-size:clamp(26px,4vw,48px);font-weight:600;margin-bottom:clamp(20px,3vw,40px)}
+</style>
+
+<section class="desksec pad c" id="desks">
+  <p class="eyebrow">New on Windows</p>
+  <h2 class="h2">Hot desk. <span class="grad">Cool head.</span></h2>
+  <p class="lede">Work in an office with hot desks? Save your screen config once and it will load wherever you plug in.</p>
+  <div class="deskart" aria-hidden="true">
+    <div class="lap"><div class="scr">Laptop</div><div class="base"></div></div>
+    <div class="mon"><div class="scr">1</div><div class="stem"></div><div class="ft"></div></div>
+    <div class="swap">⇄</div>
+    <div class="mon"><div class="scr">2</div><div class="stem"></div><div class="ft"></div></div>
+  </div>
+  <div class="steps">
+    <div class="step"><b>Set it once.</b><p>Arrange your displays the way you like them, then click Save Current Arrangement. Zonecast remembers the desk.</p></div>
+    <div class="step"><b>Plug in. Done.</b><p>Next time you plug in at a matching desk, Zonecast sets it up the same way. Automatically, or after a quick check with you.</p></div>
+    <div class="step"><b>Wrong way round?</b><p>Identical monitors in the wrong order? <kbd>Ctrl+Alt+Shift+S</kbd> swaps them and remembers it. Changed your mind? Undo Desk Setup puts things back.</p></div>
+  </div>
+</section>
+
+<style>
 .film{background:#000}
 .film video{display:block;width:100%;max-width:1180px;margin:clamp(40px,5vw,64px) auto 0;border-radius:20px;aspect-ratio:16/9;background:#0b1020}
 </style>
@@ -385,6 +425,7 @@
     <div><span>Arrange every app that has a rule</span><kbd>Ctrl+Alt+0</kbd></div>
     <div><span>Share zone 1 to 9 in a call</span><kbd>Ctrl+Alt+Shift+1–9</kbd></div>
     <div><span>Stop sharing</span><kbd>Ctrl+Alt+Shift+0</kbd></div>
+    <div><span>Swap the monitor order for this desk (Windows)</span><kbd>Ctrl+Alt+Shift+S</kbd></div>
     <div><span>Show the zones while dragging</span><kbd>Shift</kbd></div>
   </div>
 </section>
@@ -410,8 +451,9 @@
     <details><summary>Can I share part of my screen in Google Meet?</summary><p>Google Meet lets you present a tab, a window or your entire screen. To show only part of a wide monitor, start sharing a zone in Zonecast, then choose A window in Meet and pick Zonecast Share.</p></details>
     <details><summary>Doesn't Zoom already let you share a portion of the screen?</summary><p>Yes. Zoom has Share Screen, Advanced, Portion of Screen, which shares a frame you position by hand. Zonecast works the same way in every call app, starts with one shortcut, and shares the same zones you snap your windows into, so the shared area always lines up with your layout.</p></details>
     <details><summary>Is there a FancyZones-style window manager for Mac?</summary><p>Yes. FancyZones is part of Microsoft PowerToys, which runs only on Windows. Zonecast gives macOS custom zones, such as 25 / 50 / 25 on an ultrawide: hold Shift while dragging a window to snap it into a zone, or use Control+Option+1 to 9. Recent versions of macOS can tile windows into halves and quarters, but not into your own zone layouts.</p></details>
-    <details><summary>What does Zonecast cost?</summary><p>On Mac, try everything free for 7 days, then buy a licence for A$14.95 (US$9.99). It's a one-time payment, with no subscription, and the licence works on up to three Macs. The Windows version is available from the Microsoft Store.</p></details>
-    <details><summary>Does Zonecast send my screen or data anywhere?</summary><p>No. Zonecast never sends your screen, windows or zones anywhere. The shared zone is copied into a window in memory, and only the call app you choose shares it. On Mac, the only network requests are the licence check and a daily check for updates.</p></details>
+    <details><summary>What are desk setups?</summary><p>Desk setups are new in Zonecast for Windows. Arrange your displays once, then save it. Zonecast sets them up the same way whenever you plug in at a matching desk: extend or duplicate, the order of the monitors, the main display and where the laptop screen sits. Identical monitors in the wrong order? Ctrl+Alt+Shift+S swaps them, and Undo Desk Setup puts back the previous arrangement. Desk setups aren't in the Mac version yet.</p></details>
+    <details><summary>What does Zonecast cost?</summary><p>Try everything free for 7 days, on Mac or Windows. Then buy a licence for A$14.95 (US$9.99). It's a one-time payment, with no subscription. One licence works on your Macs and PCs, up to three computers in total. On Windows, Zonecast is a free download from the Microsoft Store and you buy the licence in the app.</p></details>
+    <details><summary>Does Zonecast send my screen or data anywhere?</summary><p>No. Zonecast never sends your screen, windows or zones anywhere. The shared zone is copied into a window in memory, and only the call app you choose shares it. The only network request is the licence check, plus a daily check for updates on Mac. On Windows, the Microsoft Store handles updates.</p></details>
     <details><summary>Which computers does Zonecast run on?</summary><p>Mac: macOS 13 or later on Apple silicon and Intel Macs. Windows: Windows 10 (version 2004) or Windows 11, on both x64 and Arm PCs. On Windows it installs without admin rights. On Mac it needs Accessibility permission to move windows and Screen Recording permission to share a zone.</p></details>
   </div>
 </section>
@@ -425,13 +467,13 @@
 <section class="close pad c" id="get">
   <img src="icon.svg" alt="Zonecast app icon" width="150" height="150" loading="lazy">
   <h2 class="hl">Get in the zone.</h2>
-  <p class="lede">Try Zonecast free for 7 days, then it&rsquo;s a one-time payment. No subscriptions, no fuss.</p>
+  <p class="lede">Try Zonecast free for 7 days, then it&rsquo;s a one-time payment. One licence for your Macs and PCs. No subscriptions, no fuss.</p>
   <div class="ctas">
     <a class="btn big" href="downloads/Zonecast.dmg">Download for Mac</a>
-    <a class="btn big" href="https://buy.polar.sh/polar_cl_WZaATOqPaaFwZWRGrQ0mwFgmjhaMvi2JvHJGh3tkUpA">Buy for Mac · A$14.95</a>
+    <a class="btn big" href="https://buy.polar.sh/polar_cl_WZaATOqPaaFwZWRGrQ0mwFgmjhaMvi2JvHJGh3tkUpA">Buy a licence · A$14.95</a>
     <a class="btn big" href="https://apps.microsoft.com/detail/9MTLJZ63NM8K">Get it for Windows</a>
   </div>
-  <p class="fine">Mac purchases are handled by Polar, our payment provider, which takes care of payment, tax and receipts.</p>
+  <p class="fine">Purchases are handled by Polar, our payment provider, which takes care of payment, tax and receipts. The Windows app is a free download from the Microsoft Store; buy the licence in the app or here.</p>
 </section>
 
 <footer class="foot">
